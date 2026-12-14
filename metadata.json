@@ -1,0 +1,6 @@
+{
+  "name": "Vibrant — Footwear, Bags & Accessories",
+  "description": "Shop men's and women's footwear, genuine leather belts, executive bags, and gift vouchers with fast nationwide delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
